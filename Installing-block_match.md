@@ -7,6 +7,9 @@
 * Please navigate to https://github.com/NPS-DEEP/block_match/blob/master/dist/download and click on the latest `.zip` file available.  Click on `View Raw` to download and save the `.zip` file.
 * Unzip the downloaded `.zip` file to extract the *block_match* tools.  Copy these files to a directory where you can run them or set your `PATH` variable to find them.
 
-# Dependencies
-The *block_match* tools require Python3.  Please install Python version 3 or newer, please see [[https://www.python.org/downloads/]].  On Windows systems, Python 3 must be the default Python environment.  You may verify this by typing `python` at the command prompt and observing that Python version 3 is found.
-
+# Install Requisite Tools
+*block_match* requires the *bulk_extractor* and *hashdb* tools to be installed.  To use the *Block Match Viewer*, the *Block Match Viewer* and *Python3* must be installed.  Please download and install these requisite tools:
+* **hashdb** v2.0.1 or newer from [[http://digitalcorpora.org/downloads/hashdb/]], please see [[https://github.com/simsong/hashdb/wiki/Installing-hashdb]].
+* **bulk_extractor** v1.5.5 or newer from [[http://digitalcorpora.org/downloads/bulk_extractor/]], please see [[https://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor]].
+* The latest version of **block_match** from [[https://github.com/NPS-DEEP/block_match/tree/master/dist/download]], please see [[https://github.com/NPS-DEEP/block_match/wiki/Installing-block_match]].
+* **Python 3**, please see [[https://www.python.org/downloads/]].  On Windows systems, Python 3 must be the default Python environment.  You may verify this by typing `python` at the command prompt and observing that Python version 3 is found.
