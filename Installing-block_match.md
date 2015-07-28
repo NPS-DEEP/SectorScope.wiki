@@ -1,0 +1,12 @@
+# Install block_match
+### Windows Users
+* Please navigate to the latest Windows installer at https://github.com/NPS-DEEP/block_match/blob/master/dist/download and click on the `.exe` Windows installer so that the `View Raw` selection appears.  Click on `View Raw` to download and save the Windows installer.
+* Run the downloaded Windows Installer to install the *block_match* tools and to set the system PATH variable so that these tools can be found.
+
+### Linux/Mac Users
+* Please navigate to https://github.com/NPS-DEEP/block_match/blob/master/dist/download and click on the latest `.zip` file available.  Click on `View Raw` to download and save the `.zip` file.
+* Unzip the downloaded `.zip` file to extract the *block_match* tools.  Copy these files to a directory where you can run them or set your `PATH` variable to find them.
+
+# Dependencies
+The *block_match* tools require Python3.  Please install Python version 3 or newer, please see [[https://www.python.org/downloads/]].  On Windows systems, Python 3 must be the default Python environment.  You may verify this by typing `python` at the command prompt and observing that Python version 3 is found.
+
