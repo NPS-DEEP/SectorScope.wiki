@@ -1,17 +1,14 @@
 Welcome to the block_match wiki!
 
-*block_match* provides the **block_match_viewer** tool for visualizing sector block matches in a media image.  Please see the [example screenshot](https://github.com/NPS-DEEP/block_match/wiki/Example-Screenshot).
+*block_match* provides tools for visualizing sector block matches in a media image.  Please see the [example screenshot](https://github.com/NPS-DEEP/block_match/wiki/Example-Screenshot) for an example visualization.  
 
-Data may be prepared for the *Block Match Viewer* in two ways:
-* By running Autopsy with the `Autopsy-hashdb` scanner installed, see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki.
-* By running the `bulk_extractor` with the `hashdb` scanner enabled.  To assist with running `bulk_extractor` with the correct parameters, use the `block_match` tool `be_scan.py`.
+*block_match* provides the following tools:
+* The **block_match_viewer** tool for visualizing sector block matches in a media image.
+* The **be_scan** tool to help run *bulk_extractor* with the *hashdb* scanner in order to generate output suitable as input to the **block_match_viewer**.  Note that the **be_scan** tool is not necessary if using Autopsy with the *Autopsy-hashdb* plug-in installed.  Please see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki for information on using the *Autopsy-hashdb* plugin.
 
-# Requirements
-Tools in `block_match` require that Python 3 be installed.  These tools will not work with Python 2.7.
-
-# Downloads
-* Windows users: Download the latest installer at (https://github.com/NPS-DEEP/block_match/tree/master/src_win/download).
-* Linux, Mac users: Unzip the `.zip` files at (https://github.com/NPS-DEEP/block_match/tree/master/src_win/download).
+Shortcuts:
+* [[Installing block_match]]
+* [[Demo: Matching Kitty Sources]]
 
 # License
 Please see the [[Licence]] page.
