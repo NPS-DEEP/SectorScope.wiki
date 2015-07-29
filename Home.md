@@ -1,13 +1,15 @@
 Welcome to the block_match wiki!
 
-*block_match* provides tools for visualizing sector block matches in a media image.  Please see the [example screenshot](https://github.com/NPS-DEEP/block_match/wiki/Example-Screenshot) for an example visualization.  
+The *block_match* toolset provides tools to visualize sector block matches in media images and to facilitate building and scanning against blacklist databases.  The *block_match* toolset provides the following tools:
+* **block_match_viewer**: Visualize sector block matches in a media image.  Please see the [example screenshot](https://github.com/NPS-DEEP/block_match/wiki/Example-Screenshot) for an example visualization. 
+* **be_scan**: Run *bulk_extractor* with the options required to generate output suitable as input to the **block_match_viewer**.
+* **be_import**: Run *bulk_extractor* with the options required to create a hash database of blacklist block hashes from a directory of blacklist files.
 
-*block_match* provides the following tools:
-* The **block_match_viewer** tool for visualizing sector block matches in a media image.
-* The **be_scan** tool to help run *bulk_extractor* with the *hashdb* scanner in order to generate output suitable as input to the **block_match_viewer**.  Note that the **be_scan** tool is not necessary if using Autopsy with the *Autopsy-hashdb* plug-in installed.  Please see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki for information on using the *Autopsy-hashdb* plugin.
+The **block_match_viewer** tool is compatible with the *Autopsy-hashdb* plugin, please see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki.
 
 Shortcuts:
 * [[Installing block_match]]
+* [[Running block_match]]
 * [[Demo: Matching Kitty Sources]]
 
 # License
