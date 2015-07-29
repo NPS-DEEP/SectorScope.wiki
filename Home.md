@@ -11,7 +11,7 @@ Shortcuts:
 * [[Installing block_match]]
 * [[Running block_match Tools]]
 * [[Demo: Match a File]]
-* [[Demo: Match Kitty Sources]]
+* [Demo: Kitty Blacklist](https://github.com/NPS-DEEP/Autopsy-hashdb/wiki/Demo:-Kitty-Blacklist)
 
 # License
 Please see the [[Licence]] page.
