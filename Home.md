@@ -9,7 +9,7 @@ The **block_match_viewer** tool is compatible with the *Autopsy-hashdb* plugin, 
 
 Shortcuts:
 * [[Installing block_match]]
-* [[Running block_match]]
+* [[Running block_match Tools]]
 * [[Demo: Matching Kitty Sources]]
 
 # License
