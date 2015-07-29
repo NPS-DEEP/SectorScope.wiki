@@ -1,12 +1,12 @@
 In this demo, we match block hashes in a media image with a source file.  We will perform the following steps:
-* Create a blacklist database from a mock blacklist source.
-* Scan for blacklist matches in a media image.
-* View matches and information about the matched source.
+1. Create a blacklist database from a mock blacklist source.
+1. Scan for blacklist matches in a media image.
+1. View matches and information about the matched source.
 
 # Required Resources
-1. The *block_match* toolset and the tools that the *block_match* toolset require, please see [[Installing block_match]].
-1. The mock video file that will be used as the "blacklist" source, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video.mp4).
-1. The mock media image containing part of the mock video, but with much of the video redacted, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video_redacted_image).
+* The *block_match* toolset and the tools that the *block_match* toolset require, please see [[Installing block_match]].
+* The mock video file that will be used as the "blacklist" source, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video.mp4).
+* The mock media image containing part of the mock video, but with much of the video redacted, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video_redacted_image).
 
 # Steps
 1. For convenience, please put the `mock_video.mp4` and `mock_video_redacted_image` files together in a new working directory.
