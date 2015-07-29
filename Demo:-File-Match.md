@@ -1,4 +1,5 @@
 In this demo, we match block hashes in a media image with a source file.  We will perform the following steps:
+
 1. Create a blacklist database from a mock blacklist source.
 1. Scan for blacklist matches in a media image.
 1. View matches and information about the matched source.
