@@ -5,7 +5,11 @@
 
 ### Linux/Mac Users
 * Please navigate to https://github.com/NPS-DEEP/block_match/blob/master/dist/download and click on the latest `.zip` file available.  Click on `View Raw` to download and save the `.zip` file.
-* Unzip the downloaded `.zip` file to extract the *block_match* tools.  Copy these files to a directory where you can run them or set your `PATH` variable to find them.
+* Unzip the downloaded `.zip` file to extract the *block_match* tools.
+* Copy these unzipped files to a directory where you can run them or set your `PATH` variable to find them.  For example create directory `local/bin` in your home directory and copy the files there.  Then add this text to your $HOME/.bash file and then close and reopen your command window so that these tools can be found:
+
+        # User specific aliases and functions
+        PATH=$HOME/local/bin:$PATH
 
 # Install Requisite Tools
 *block_match* requires the *bulk_extractor* and *hashdb* tools to be installed.  To use the *Block Match Viewer*, the *Block Match Viewer* and *Python3* must be installed.  Please download and install these requisite tools:
