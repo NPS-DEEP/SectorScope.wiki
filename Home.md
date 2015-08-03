@@ -8,7 +8,7 @@ The *block_match* toolset provides tools to visualize sector block matches in me
 The **block_match_viewer** tool is compatible with the *Autopsy-hashdb* plugin, please see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki.
 
 Shortcuts:
-* [[Installing block_match]]
+* [[Installing NPS-block_match]]
 * [[Running block_match Tools]]
 * [[Demo: Match a File]]
 * [Demo: Kitty Blacklist](https://github.com/NPS-DEEP/Autopsy-hashdb/wiki/Demo:-Kitty-Blacklist)
