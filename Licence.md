@@ -1,4 +1,4 @@
-block_match code is provided with the following notice:
+NPS-block_match code is provided with the following notice:
 
 The software provided here is released by the Naval Postgraduate School, an agency of the U.S. Department of Navy. The software bears no warranty, either expressed or implied. NPS does not assume legal liability nor responsibility for a User's use of the software or the results of such use.
 
