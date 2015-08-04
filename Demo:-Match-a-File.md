@@ -5,7 +5,7 @@ In this demo, we match block hashes in a media image with a source file.  We wil
 1. View matches and information about the matched source.
 
 # Required Resources
-* The *block_match* toolset and the tools that the *block_match* toolset require, please see [[Installing block_match]].
+* The *block_match* toolset and the tools that the *block_match* toolset require, please see [[Installing NPS-block_match]].
 * The mock video file that will be used as the "blacklist" source, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video.mp4).
 * The mock media image containing part of the mock video, but with much of the video redacted, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video_redacted_image).
 
