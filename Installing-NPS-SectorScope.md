@@ -17,6 +17,16 @@
 * **bulk_extractor** v1.5.5 or newer from [[http://digitalcorpora.org/downloads/bulk_extractor/]], please see [[https://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor]].
 * **Python 3**, please see [[https://www.python.org/downloads/]].  On Windows systems, Python 3 must be the default Python environment.  You may verify this by typing `python` at the command prompt and observing that Python version 3 is found.
 
+# Install the **SectorScope** Autopsy plug-in module
+The **SectorScope** Windows installer installs the requisite `.nbm` Autopsy plug-in module onto the desktop.
+Please follow these steps to install this module:
+
+1. From the menu, select `Tools | Plugins`.
+1. Open the `Downloaded` tab and click the `Add Plugins...` button.
+1. From the `Add Plugins` window, navigate to the downloaded `.nbm` module file and open it.
+1. Click `Install` and follow the wizard.
+Please note that it may be difficult to replace an old module of NPS-Autopsy-hashdb already installed in Autopsy.  If the error `Some plugins require plugin org.jdesktop.beansbinding to be installed` appears, it may be necessary to uninstall and reinstall Autopsy.
+
 # Developers
 * **NPS-SectorScope** is available on GitHub:
 
