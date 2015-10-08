@@ -7,7 +7,7 @@ This demo requires that the Block Hash Blacklist ingest module be installed in A
 Create the Kitty block hash blacklist by importing block hashes from Kitty files:
 
 1. Download the Kitty Blacklist files from [[http://digitalcorpora.org/corpora/scenarios/2009-m57-patents/KittyMaterial/]] into new directory `KittyMaterial`.
-1. Import the Kitty block hashes from the files in `KittyMaterial` using the *import* function in *SectorScope.
+1. Import the Kitty block hashes from the files in `KittyMaterial` using the *import* function in *SectorScope*.
 
 1. Move the newly created database from `be_kitty_imported/hashdb.hdb` to `kitty_blacklist.hdb`.
 
