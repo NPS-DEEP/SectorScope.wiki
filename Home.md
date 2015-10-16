@@ -1,11 +1,9 @@
-Welcome to the block_match wiki!
+Welcome to the NPS-SectorScope wiki!
+*SectorScope* provides a visualization of block matches obtained by scanning for previously identified blocks in a media image.  Additionally, *SectorScope* provides the ability to import blacklist block hashes into a hash database and to scan for these block hashes in a media image.
 
-The *block_match* toolset provides tools to visualize sector block matches in media images and to facilitate building and scanning against blacklist databases.  The *block_match* toolset provides the following tools:
-* **block_match_viewer**: Visualize sector block matches in a media image.  Please see the [example screenshot](https://github.com/NPS-DEEP/block_match/wiki/Example-Screenshot) for an example visualization. 
-* **be_scan**: Run *bulk_extractor* with the options required to generate output suitable as input to the **block_match_viewer**.
-* **be_import**: Run *bulk_extractor* with the options required to create a hash database of blacklist block hashes from a directory of blacklist files.
+*SectorScope* includes a plug-in module so that it can be run from *Autopsy*.
 
-The **block_match_viewer** tool is compatible with the *Autopsy-hashdb* plugin, please see https://github.com/NPS-DEEP/Autopsy-hashdb/wiki.
+Here is an ![Example SectorScope screenshot](https://github.com/NPS-DEEP/NPS-SectorScope/doc/sectorscope_um/screenshots/SectorScope_main.png)
 
 Shortcuts:
 * [[Installing NPS-block_match]]
