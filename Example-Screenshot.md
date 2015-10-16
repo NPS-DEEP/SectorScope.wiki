@@ -1,5 +1,5 @@
 # Main Window
-Here is an example screenshot of the _Block Match Viewer_ tool.![Screenshot of tool](https://github.com/NPS-DEEP/block_match/blob/master/doc/viewer_um/screenshots/block_match_viewer_main.png)
+Here is an example screenshot of the _Block Match Viewer_ tool. [[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/SectorScope_main.png]]
 
 Here are some comments about this view:
 * The top-middle part of the view shows that the Block Match Viewer is displaying block matches in the 1GiB disk image `jo-favorites-usb-2009-12-11.E01` matching source files in hashdb image `kitty_blacklist.hdb`.  These files may be obtained as described in the [Kitty Blacklist Demo](https://github.com/NPS-DEEP/Autopsy-hashdb/wiki/Kitty-Blacklist-Demo).
