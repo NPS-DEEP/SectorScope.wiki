@@ -1,10 +1,10 @@
 # Install NPS-SectorScope
 ### Windows Users
-* Please navigate to the latest Windows installer at https://github.com/NPS-DEEP/NPS-SectorScope/blob/master/dist/download and click on the `.exe` Windows installer so that the `View Raw` selection appears.  Click on `View Raw` to download and save the Windows installer.
+* Please navigate to the latest Windows installer at https://github.com/NPS-DEEP/NPS-SectorScope/tree/master/install/download and click on the `.exe` Windows installer so that the `View Raw` selection appears.  Click on `View Raw` to download and save the Windows installer.
 * Run the downloaded Windows Installer to install the *NPS-SectorScope* tools and to set the system PATH variable so that these tools can be found.
 
 ### Linux/Mac Users
-* Please navigate to https://github.com/NPS-DEEP/NPS-SectorScope/blob/master/dist/download and click on the latest `.zip` file available.  Click on `View Raw` to download and save the `.zip` file.
+* Please navigate to https://github.com/NPS-DEEP/NPS-SectorScope/tree/master/install/download and click on the latest `.zip` file available.  Click on `View Raw` to download and save the `.zip` file.
 * Unzip the downloaded `.zip` file to extract the *NPS-SectorScope* tools.
 * Copy these unzipped files to a directory where you can run them or set your `PATH` variable to find them.  For example create directory `local/bin` in your home directory and copy the files there.  Then add this text to your $HOME/.bash file and then close and reopen your command window so that these tools can be found:
 
