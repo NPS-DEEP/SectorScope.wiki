@@ -12,10 +12,10 @@
         PATH=$HOME/local/bin:$PATH
 
 # Install Requisite Tools
-*NPS-SectorScope* requires *bulk_extractor*, *hashdb*, and *Python3*.  Please download and install these tools and Python:
+*NPS-SectorScope* requires *bulk_extractor*, *hashdb*, and *Python*.  Please download and install these tools and Python:
 * **hashdb** v2.0.1 or newer from [[http://digitalcorpora.org/downloads/hashdb/]], please see [[https://github.com/simsong/hashdb/wiki/Installing-hashdb]].
 * **bulk_extractor** v1.5.5 or newer from [[http://digitalcorpora.org/downloads/bulk_extractor/]], please see [[https://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor]].
-* **Python 3**, please see [[https://www.python.org/downloads/]].  On Windows systems, Python 3 must be the default Python environment.  You may verify this by typing `python` at the command prompt and observing that Python version 3 is found.
+* **Python**, please see [[https://www.python.org/downloads/]].  **SectorScope** is compatible with Python2.7 and Python3.
 
 # Install the **SectorScope** Autopsy plug-in module
 The **SectorScope** Windows installer installs the requisite `.nbm` Autopsy plug-in module onto the desktop.
