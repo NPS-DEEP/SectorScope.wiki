@@ -24,7 +24,7 @@ Please follow these steps to install this module:
 
 1. Open Autopsy.  From the Autopsy menu, select `Tools | Plugins`.
 1. Open the `Downloaded` tab and click the `Add Plugins...` button.
-1. From the `Add Plugins` window, navigate to the downloaded `.nbm` module file and open it.
+1. From the `Add Plugins` window, navigate to the `.nbm` module file that was installed onto the desktop, and open it.
 1. Click `Install` and follow the wizard.
 Please note that it may be difficult to replace an old module of NPS-Autopsy-hashdb already installed in Autopsy.  If the error `Some plugins require plugin org.jdesktop.beansbinding to be installed` appears, it may be necessary to uninstall and reinstall Autopsy.
 
