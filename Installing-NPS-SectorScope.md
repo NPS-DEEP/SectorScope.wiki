@@ -16,12 +16,13 @@
 * **hashdb** v2.0.1 or newer from [[http://digitalcorpora.org/downloads/hashdb/]], please see [[https://github.com/simsong/hashdb/wiki/Installing-hashdb]].
 * **bulk_extractor** v1.5.5 or newer from [[http://digitalcorpora.org/downloads/bulk_extractor/]], please see [[https://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor]].
 * **Python**, please see [[https://www.python.org/downloads/]].  **SectorScope** is compatible with Python2.7 and Python3.
+* If you would like to run *SectorScope* from *Autopsy*, please also install **Autopsy**, [[http://www.sleuthkit.org/autopsy]].
 
 # Install the **SectorScope** Autopsy plug-in module
 The **SectorScope** Windows installer installs the requisite `.nbm` Autopsy plug-in module onto the desktop.
 Please follow these steps to install this module:
 
-1. From the menu, select `Tools | Plugins`.
+1. Open Autopsy.  From the Autopsy menu, select `Tools | Plugins`.
 1. Open the `Downloaded` tab and click the `Add Plugins...` button.
 1. From the `Add Plugins` window, navigate to the downloaded `.nbm` module file and open it.
 1. Click `Install` and follow the wizard.
