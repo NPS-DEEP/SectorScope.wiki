@@ -28,6 +28,15 @@ Please follow these steps to install this module:
 1. Click `Install` and follow the wizard.
 Please note that it may be difficult to replace an old module of NPS-Autopsy-hashdb already installed in Autopsy.  If the error `Some plugins require plugin org.jdesktop.beansbinding to be installed` appears, it may be necessary to uninstall and reinstall Autopsy.
 
+# Configure the SectorScope Autopsy Plug-in Module
+The path to the hashdb database must be configured:
+
+1. Start a new case, `File | New Case...`, fill in the Case Information fields, and click `Next`.
+1. Fill in Case Information and click `Finish`.
+1. For Add Data Source (1 of 3), put in a media image for Autopsy to process and click `Next`.
+1. For Add Data Source (2 of 3), select checkboxes as desired, then click on `NPS-SectorScope` text to configure the path to your hashdb database to scan against.  Currently a file chooser is not available, so please type in the full path, for example: `C:\Users\me\my_hashdb.hdb`.  Click `Next`.
+1. For Add Data Source (3 of 3) click `Finish`.  When the NPS-SectorScope module begins processing, Autopsy will display "NPS-SectorScope ..." as bulk_extractor runs, which may take up to several hours.  Unfortunately, bulk_extractor progress is not currently indicated.  For diagnostics: please see text in the generated `bulk_extractor\report.xml` file and in the generated log file and try running the bulk_extractor scanner directly from SectorScope.
+
 # Developers
 * **NPS-SectorScope** is available on GitHub:
 
