@@ -28,3 +28,33 @@ Start *SectorScope* in one of the following ways:
 * `+S` Select a range and ignore all sources containing hashes in this range.
 * `-H` Stop ignoring all ignored hashes.
 * `-S` Stop ignoring all ignored sources.
+
+# Histogram
+[[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/bar.png]]
+The histogram view shows the frequency of hash matches at given offsets in the media image.
+Frequency is distributed across about 300 buckets and is graphed as vertical bars.
+Bars are colored blue.  If hashes are ignored, a blue tick is shown indicating frequency, instead of a bar.
+Highlighted bars are colored green.
+When selecting a range, the range is shaded light blue.
+
+Use the mouse to navigate:
+
+* Move the mouse to hover over a bar.
+* Click and drag to select a range.  Click to unselect a range.
+* Right-click and drag to pan.
+* Roll the wheel to zoom in and out.
+
+# Histogram Controls
+[[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/bar_controls.png]]
+
+* Zoom to full scale.
+* Zoom to range selection.
+* Show a hex dump of a region within a range selection.
+* Manage annotations about regions of the image such as volume metadata, associated filenames, etc, this capability is currently not implemented and is expected to be incrementally introduced.
+* Increase or decrease the vertical scale by a factor of ten to rescale tall or short bars.
+
+# Histogram Annotation
+[[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/bar_annotation.png]]
+* `Bar width` The amount of the media image that one bar spans.
+* `Bar matches` The amount of matches under the bar that the cursor is hovering over.  Three values are shown: total matches, highlighted matches (h), and ignored matches (i).
+* `Range` The 
