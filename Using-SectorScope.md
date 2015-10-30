@@ -57,4 +57,27 @@ Use the mouse to navigate:
 [[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/bar_annotation.png]]
 * `Bar width` The amount of the media image that one bar spans.
 * `Bar matches` The amount of matches under the bar that the cursor is hovering over.  Three values are shown: total matches, highlighted matches (h), and ignored matches (i).
-* `Range` The 
+* `Range` The amount of the media image that the selected range spans.
+* The first and last offset across the histogram is shown.
+* The horizontal scale is shown, indicating the number of hash matches required to reach that height.
+
+# Source Table
+[[https://raw.githubusercontent.com/NPS-DEEP/NPS-SectorScope/master/doc/sectorscope_um/screenshots/sources_excerpt.png]]
+Here are some properties of the source table:
+
+* If a range is selected, only sources with hashes in that range are shown.  Otherwise, all hashes are shown.
+* If all hashes of a source are ignored, that source will not be shown.
+* Click on a source row to highlight that source.  Click again to un-highlight it.
+
+Source rows contain the following information:
+
+* The source ID, an internal index *hashdb* uses to reference a given source.
+* `%Match` The percent of this source that was matched by the scan.
+* `#Match` The number of matches matched by the scan.
+* `#M(h)` The number of matches that are highlighted.
+* `Size` The size of the source file matched.
+* `Repository Name` The Repository name given to the source imported.
+* `Filename` The filename given to the source imported.
+
+
+* I
