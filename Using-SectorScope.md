@@ -78,6 +78,3 @@ Source rows contain the following information:
 * `Size` The size of the source file matched.
 * `Repository Name` The Repository name given to the source imported.
 * `Filename` The filename given to the source imported.
-
-
-* I
