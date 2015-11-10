@@ -15,8 +15,9 @@
 *NPS-SectorScope* requires *bulk_extractor*, *hashdb*, and *Python*.  Please download and install these tools and Python:
 * **hashdb** v2.0.1 or newer from [[http://digitalcorpora.org/downloads/hashdb/]], please see [[https://github.com/simsong/hashdb/wiki/Installing-hashdb]].
 * **bulk_extractor** v1.5.5 or newer from [[http://digitalcorpora.org/downloads/bulk_extractor/]], please see [[https://github.com/simsong/bulk_extractor/wiki/Installing-bulk_extractor]].
-* **Python**, please see [[https://www.python.org/downloads/]].  **SectorScope** is compatible with Python2.7 and Python3.
-* If you would like to run *SectorScope* from *Autopsy*, please also install **Autopsy**, [[http://www.sleuthkit.org/autopsy]].
+* **Python**, please see [[https://www.python.org/downloads/]].  *SectorScope* is compatible with Python2.7 and Python3.
+* **TSK**: To support media image annotations, please install TSK executables and libraries from [[http://www.sleuthkit.org/sleuthkit/download.php]] and set your `PATH` variable to include the installed `bin` directory.
+* **Autopsy**: If you would like to run *SectorScope* from *Autopsy*, please also install *Autopsy*, [[http://www.sleuthkit.org/autopsy]].
 
 # Install the **SectorScope** Autopsy plug-in module
 The **SectorScope** Windows installer installs the requisite `.nbm` Autopsy plug-in module onto the desktop.
