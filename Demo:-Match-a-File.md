@@ -5,7 +5,7 @@ In this demo, we match block hashes in a media image with a source file.  We wil
 1. View matches and information about the matched source.
 
 # Required Resources
-* *SectorScope and the tools it requires, please see [[Installing NPS-SectorScope]].
+* *SectorScope* and the tools it requires, please see [[Installing NPS-SectorScope]].
 * The mock video file that will be used as the "blacklist" source, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video.mp4).
 * The mock media image containing part of the mock video, but with much of the video redacted, from [here](http://digitalcorpora.org/downloads/hashdb/demo/mock_video_redacted_image).
 
