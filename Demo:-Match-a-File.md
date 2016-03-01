@@ -20,9 +20,9 @@ In this demo, we match block hashes in a media image with a source file.  We wil
 
         be_scan.py demo_video_redacted_image be_imported/hashdb.hdb be_scanned
 
-1. View the results created in directory `be_scanned` using *block_match_viewer*:
+1. View the results created in directory `be_scanned` using *SectorScope*:
 
-        block_match_viewer.py be_imported
+        sectorscope.py -i be_imported
 
 # Steps (using Autopsy-hashdb)
 1. Follow steps 1, 2, and 3 above to create the blacklist database.
@@ -30,5 +30,5 @@ In this demo, we match block hashes in a media image with a source file.  We wil
 1. In Autopsy, open a Case and in step 1 of Add Data Source select the `mock_video_redacted_image` data source.
 1. In step 2 of Add Data Source, enable the `Block Hash Blacklist` scanner.
 1. Also in step 2 of Add Data Source, click on `Block Hash Blacklist` to open its configuration window and for `Path to block hash database` enter the full path to the `be_imported/hashdb.hdb` database.  Autopsy will remember this setting.  Click `Next` and then click `Finish`.
-1. When processing completes, click on `Reports` in the tree on the left to show the Reports table.  In the Reports table, click on the `Block Hash Blacklist` cell to open the Block Match Viewer.
+1. When processing completes, click on `Reports` in the tree on the left to show the Reports table.  In the Reports table, click on the `Block Hash Blacklist` cell to open *SectorScope*.
 
