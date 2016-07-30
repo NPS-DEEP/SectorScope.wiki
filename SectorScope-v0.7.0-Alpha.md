@@ -7,3 +7,4 @@ SectorScope v0.7.0-Alpha-1 is compatible with hashdb v3.0-Alpha-7.
 * The Open window allows the user to specify alternate paths to the media image and to the hash database.  This allows users to be able to open scans after required files have been moved.
 * Performance when loading a scan database is improved because JSON scan data provided by *hashdb* is now more hierarchical.
 * The version numbers of *SectorScope* and *hashdb* are now available via the new Information button.
+* A Users Manual is now available.
