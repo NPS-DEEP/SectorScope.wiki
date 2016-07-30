@@ -8,3 +8,7 @@ SectorScope v0.7.0-Alpha-1 is compatible with hashdb v3.0-Alpha-7.
 * Performance when loading a scan database is improved because JSON scan data provided by *hashdb* is now more hierarchical.
 * The version numbers of *SectorScope* and *hashdb* are now available via the new Information button.
 * A Users Manual is now available.
+
+### To Do:
+* The Autopsy plug-in module needs tested.
+* The Autopsy plug-in module should be reworked to scan using *hashdb* instead of *bulk_extractor*.
