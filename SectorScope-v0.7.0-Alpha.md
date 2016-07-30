@@ -11,4 +11,4 @@ SectorScope v0.7.0-Alpha-1 is compatible with hashdb v3.0-Alpha-7.
 
 ### To Do:
 * The Autopsy plug-in module needs tested.
-* The Autopsy plug-in module should be reworked to scan using *hashdb* instead of *bulk_extractor*.
+* The Autopsy plug-in module should be reworked to scan for matching block hashes using *hashdb* instead of *bulk_extractor*.  A concern is that some users might want the module to not scan but to allow another module that runs bulk_extractor to perform the scan.
