@@ -1,4 +1,4 @@
-SectorScope v0.7.0-Alpha-1 is compatible with hashdb v3.0-Alpha-7.
+SectorScope v0.7.0-Alpha2 is compatible with hashdb v3.0-Alpha-8.
 
 ### Added:
 * Low and high entropy filters are added.
@@ -9,6 +9,9 @@ SectorScope v0.7.0-Alpha-1 is compatible with hashdb v3.0-Alpha-7.
 * The version numbers of *SectorScope* and *hashdb* are now available via the new Information button.
 * A Users Manual is now available.
 
-### To Do:
-* The Autopsy plug-in module needs tested.
-* The Autopsy plug-in module should be reworked to scan for matching block hashes using *hashdb* instead of *bulk_extractor*.  A concern is that some users might want the module to not scan but to allow another module that runs bulk_extractor to perform the scan.
+### Bugs/Limitations
+* The histogram bar thumb wheel zoom function may not work on Windows systems.
+* The GUI is sluggish.  The GUI needs to be redesigned so that actions that take time are performed on alternate threads.
+
+### Proposed future work
+We expect to replace the existing GUI, which is based on the Tkinter package, with PyQT or PySide, to enable a more professional look and feel.
