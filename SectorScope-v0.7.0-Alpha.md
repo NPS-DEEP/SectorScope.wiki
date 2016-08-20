@@ -1,6 +1,7 @@
 SectorScope v0.7.0-Alpha2 is compatible with hashdb v3.0-Alpha-8.
 
 ### Added:
+* *SectorScope* accepts uncompressed recursion paths such as `500-zip-80`.  *SectorScope* adds these matches to the histogram bar containing the media offset, in this example, byte offset `500`.  *SectorScope* shows sources from uncompressed content as files with a recursion path name appended, for example `myfile-500-zip`.
 * Low and high entropy filters are added.
 * Byte alignment is removed as this is a *hashdb* property, not a *SectorScope* property.  Users now work with Sectors.
 * A switch is added to disable auto-Y-axis histogram bar scaling.  By disabling scaling, users can spot matches in bars that would otherwise appear empty.
@@ -14,4 +15,4 @@ SectorScope v0.7.0-Alpha2 is compatible with hashdb v3.0-Alpha-8.
 * The GUI is sluggish.  The GUI needs to be redesigned so that actions that take time are performed on alternate threads.
 
 ### Proposed future work
-We expect to replace the existing GUI, which is based on the Tkinter package, with PyQT or PySide, to enable a more professional look and feel.
+We expect to replace the existing GUI, which is based on the Tkinter package, with PyQT to enable a more professional look and feel.
