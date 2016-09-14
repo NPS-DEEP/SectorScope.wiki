@@ -7,5 +7,6 @@ Welcome to the NPS-SectorScope wiki!
 ## Quick Links
 * [Release Notes](https://github.com/NPS-DEEP/NPS-SectorScope/blob/master/doc/announce/announce_0.7.0.md)
 * [Download](http://digitalcorpora.org/downloads/sectorscope)
+* [[Install|Installing SectorScope]]
 * [Users Manual](http://digitalcorpora.org/downloads/sectorscope/sectorscope_um.pdf)
 * [[Licence]]
