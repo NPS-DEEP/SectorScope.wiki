@@ -12,4 +12,4 @@ This page provides a brief summary of how to install SectorScope.  For detailed 
 # Developers
 * **SectorScope** is available on GitHub:
 
-        git clone https://github.com/NPS-DEEP/NPS-SectorScope.git
+        git clone https://github.com/NPS-DEEP/SectorScope.git
