@@ -7,6 +7,9 @@ Welcome to the NPS-SectorScope wiki!
 ## Compatibility with hashdb
 *SectorScope* v0.7.1 is compatible with *hashdb* v3.1.0 while *SectorScope* v0.7.0 is compatible with *hashdb* v3.0.0.
 
+## Limitations
+The Windows configuration of *SectorScope* v0.7.1 is not distributed.
+
 ## Quick Links
 * [Release Notes](https://github.com/NPS-DEEP/NPS-SectorScope/blob/master/doc/announce/announce_0.7.0.md)
 * [Download](http://digitalcorpora.org/downloads/sectorscope)
